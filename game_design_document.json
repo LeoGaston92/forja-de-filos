@@ -1,0 +1,99 @@
+{
+  "title": "Forja de Filos",
+  "language": [
+    "es"
+  ],
+  "hook": "Funde metal y forja espadas",
+  "game_overview": "Conviértete en maestro herrero en un taller 3D donde fundes lingotes, martillas hojas incandescentes con precisión, templas el acero y ensamblas empuñaduras para cumplir cinco encargos reales.",
+  "artstyle": "fantasy",
+  "genre": "arcade",
+  "winning_condition": "Forjar, templar, afilar y ensamblar con éxito los 5 encargos de espadas del reino manteniendo la integridad de cada hoja antes de que termine el tiempo.",
+  "losing_condition": "La integridad de la hoja llega a 0% por martillazos imprecisos o sobrecalentamiento en el horno, o se agota el tiempo límite del encargo.",
+  "player_mode": "single_player",
+  "supported_orientations": [
+    "landscape",
+    "portrait"
+  ],
+  "input_methods": [
+    "touch",
+    "mouse",
+    "keyboard"
+  ],
+  "score_options": {
+    "score_type": "points",
+    "score_order": "higher_is_better"
+  },
+  "low_end_device_support": false,
+  "mobile_playable": true,
+  "content_descriptors": [],
+  "controls": [
+    {
+      "input": "Espacio / Clic / Toque: Mantener sobre el fuelle o piedra de afilar",
+      "action": "Aviva las brasas del horno para calentar el lingote o presiona la hoja contra la rueda de afilado."
+    },
+    {
+      "input": "Espacio / Clic / Toque: Tocar puntos calientes en el yunque",
+      "action": "Descarga el martillo en el instante preciso del anillo rítmico para moldear la hoja incandescente."
+    },
+    {
+      "input": "A / D o Flechas Izquierda/Derecha / Toque: Botones de selección",
+      "action": "Cambia entre aleaciones, formas de hoja, guardas, empuñaduras y pomos en la mesa de diseño."
+    },
+    {
+      "input": "Enter / E / Toque: Botón de fase / Sumergir",
+      "action": "Confirma el diseño elegido, sumerge la hoja en el barril de templado o entrega la espada terminada."
+    }
+  ],
+  "sections": [
+    {
+      "title": "Touch Controls Plan",
+      "content": "No virtual pad: sin controles direccionales ni botones de flecha en pantalla. El jugador interactúa mediante toque directo, mantener pulsado y arrastre sobre las estaciones 3D (fuelle del horno, nodos luminosos en el yunque, barril de templado y piedra de afilar), junto con accesos táctiles compactos para seleccionar piezas de la espada, manteniendo el teclado y el ratón siempre activos.",
+      "summary": "Interacción táctil directa sobre las estaciones 3D de la herrería sin pad virtual."
+    },
+    {
+      "title": "Pilares de Diseño",
+      "content": "1. Forja Táctil en 3D: Cada martillazo transforma físicamente la geometría y el brillo térmico de la espada sobre el yunque. 2. Personalización Artesanal: Combinar aleaciones, perfiles de hoja, guardas y pomos crea espadas visualmente distintas. 3. Tensión y Precisión: Controlar la temperatura del metal y acertar en la ventana óptima recompensa la maestría con puntuaciones elevadas.",
+      "summary": "Sensación táctil de forja, artesanía visual 3D y precisión rítmica."
+    },
+    {
+      "title": "Bucle Principal",
+      "content": "El herrero recibe un encargo real con plano de especificaciones (metal, hoja y estilo de empuñadura). Paso 1 (Fundición): Elegir aleación y calentar el lingote en el horno hasta la zona térmica óptima. Paso 2 (Yunque): Golpear los nodos incandescentes siguiendo el anillo de precisión para forjar la hoja. Paso 3 (Templado y Afilado): Sumergir la hoja en el barril de agua liberando vapor y afilar los biseles en la rueda de piedra. Paso 4 (Ensamblaje): Montar guarda, empuñadura y pomo para completar el encargo y ganar puntos de maestría. Completar los 5 encargos otorga la victoria; agotar el tiempo o romper la hoja provoca derrota.",
+      "summary": "Ciclo de 4 fases: Fundir, Martillar, Templar/Afilar y Ensamblar."
+    },
+    {
+      "title": "Mecánicas Principales",
+      "content": "1. Control Térmico del Horno: Bombear el fuelle sube la temperatura; pasarse sobrecalienta y daña la integridad, mientras que acertar en la banda dorada otorga bonificación de ductilidad. 2. Forjado Rítmico en Yunque: Un anillo contráctil rodea cada nodo caliente de la hoja; golpear en la zona perfecta maximiza la calidad y refina el perfil 3D del filo. 3. Templado y Afilado Continuo: Sumergir en el momento justo endurece el acero y mantener la hoja sobre la piedra giratoria dispara chispas hasta alcanzar 100% de filo. 4. Ensamblaje Modular: Elegir las piezas que coinciden con el plano del cliente suma un multiplicador de fidelidad.",
+      "summary": "Control térmico, martilleo rítmico, templado y ensamblaje modular 3D."
+    },
+    {
+      "title": "Cámara 3D y Alineación de Movimiento",
+      "content": "Sistema de Coordenadas 3D: Espacio diestro de Three.js (+Y arriba, +X derecha, -Z hacia el fondo del taller). Perspectiva de Cámara: Cámara de taller en primera/tercera persona semicenital (FOV 46) que interpola suavemente su posición y objetivo hacia la estación activa (Horno a la izquierda, Yunque al centro, Barril y Piedra de Afilar a la derecha, y Exhibidor rotatorio en el centro durante el ensamblaje). Alineación de Activos: Todas las espadas se construyen con su eje principal alineado y orientado hacia -Z, con sus soportes apoyados exactamente en Y=0 sobre el suelo del taller. Dinámica Física 3D: Cuerpos rígidos Rapier para el entorno del taller y chispas/fragmentos dinámicos con gravedad en -Y al martillar y afilar.",
+      "summary": "Cámara orbital cinematográfica con transiciones suaves entre estaciones de la herrería."
+    },
+    {
+      "title": "Jerarquía de Escena 3D e Iluminación",
+      "content": "Separación de Escena y Atmósfera: Taller de herrería medieval semiabierto al atardecer dorado con cielos cálidos ámbar y colinas boscosas procedurales en el horizonte. Se utilizan luces físicamente correctas de alta intensidad (ambiente >= 1.6, luz solar direccional >= 3.2 y luz hemisférica cálida), reforzadas por el resplandor anaranjado dinámico del horno. Topografía y Construcción Procedural: Suelo de losas de piedra gruesas con colisionadores sólidos, vigas de madera, chimenea de piedra, yunque forjado, fuelle animado, barril de agua, rueda de afilar y armero con espadas ya terminadas. Lenguaje Visual de Peligros: El sobrecalentamiento y los golpes críticos fallidos se señalan mediante destellos rojo carmesí emisivos y grietas incandescentes en la hoja. Integración HUD: Los indicadores de fase, barra de temperatura, calidad, puntuación y botones de selección se muestran en zonas seguras HTML/Tailwind sin cubrir el yunque ni la espada central.",
+      "summary": "Herrería medieval al atardecer dorado con iluminación físicamente correcta de alta intensidad."
+    },
+    {
+      "title": "Personajes y Encargos",
+      "content": "El jugador encarna al Maestro Herrero (mostrando herramientas 3D animadas como martillo de forja y tenazas) cumpliendo encargos para clientes del reino: 1. Daga de Explorador (Hierro), 2. Espada de Guardia (Acero), 3. Cimitarra Solar (Bronce Dorado), 4. Estoque Lunar (Plata), 5. Mandoble Real (Obsidiana Rúnica). Un maestro aprendiz NPC observa desde el mostrador animando la herrería.",
+      "summary": "El maestro herrero y cinco encargos progresivos del reino."
+    },
+    {
+      "title": "Herramientas de Claridad",
+      "content": "Un plano visual compacto muestra siempre la combinación objetivo (metal, hoja, guarda y empuñadura). Los anillos de sincronización en el yunque cambian de color (ámbar a verde esmeralda en el punto exacto) y la barra térmica marca claramente la zona ideal para que el jugador lea el momento óptimo desde cualquier ángulo.",
+      "summary": "Guías visuales de temperatura, anillos rítmicos y plano de referencia."
+    },
+    {
+      "title": "Sensación de Juego y Retroalimentación",
+      "content": "Anticipación: El martillo 3D se eleva y se inclina antes de caer; el fuelle se comprime impulsando las llamas del horno. Cambio de Estado: El color emisivo de la hoja transiciona en tiempo real desde gris frío a rojo cereza, naranja vivo y amarillo blanco según su temperatura; al sumergirla en agua brotan nubes de vapor 3D. Impacto y Resolución: Cada martillazo perfecto dispara una ráfaga de chispas 3D con gravedad, sacudida breve de cámara, destello luminoso y repique metálico resonante; al terminar la espada gira con aura dorada y fanfarria.",
+      "summary": "Deformación de malla, lluvias de chispas 3D, vapor, vibración de cámara y sonido metálico."
+    },
+    {
+      "title": "Accesibilidad y Estructura",
+      "content": "Indicadores por forma y color en los medidores térmicos y rítmicos, soporte completo para pantalla vertical y horizontal, modo de asistencia opcional que amplía las ventanas de precisión y menú completo (Inicio, Pausa, Reintentar nivel, Victoria y Derrota) con progreso de encargos y tabla de puntuación.",
+      "summary": "Alto contraste visual, soporte móvil y flujo completo de menús con guardado."
+    }
+  ]
+}

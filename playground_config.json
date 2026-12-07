@@ -1,0 +1,83 @@
+{
+  "schema": [
+    {
+      "name": "timeLimit",
+      "type": "number",
+      "label": "Tiempo por Encargo (s)",
+      "default": 95,
+      "min": 55,
+      "max": 160,
+      "step": 5
+    },
+    {
+      "name": "maxHealth",
+      "type": "number",
+      "label": "Integridad Inicial (%)",
+      "default": 100,
+      "min": 60,
+      "max": 150,
+      "step": 10
+    },
+    {
+      "name": "heatRiseRate",
+      "type": "number",
+      "label": "Velocidad del Fuelle",
+      "default": 36,
+      "min": 20,
+      "max": 60,
+      "step": 2
+    },
+    {
+      "name": "heatCoolRate",
+      "type": "number",
+      "label": "Enfriamiento del Horno",
+      "default": 11,
+      "min": 4,
+      "max": 22,
+      "step": 1
+    },
+    {
+      "name": "anvilWindowScale",
+      "type": "number",
+      "label": "Ventana de Martilleo",
+      "default": 1.0,
+      "min": 0.7,
+      "max": 1.5,
+      "step": 0.1
+    },
+    {
+      "name": "grindSpeed",
+      "type": "number",
+      "label": "Velocidad de Afilado",
+      "default": 38,
+      "min": 20,
+      "max": 70,
+      "step": 2
+    },
+    {
+      "name": "overheatDamage",
+      "type": "number",
+      "label": "Daño por Sobrecalentamiento",
+      "default": 14,
+      "min": 6,
+      "max": 28,
+      "step": 2
+    },
+    {
+      "name": "enableCameraShake",
+      "type": "boolean",
+      "label": "Vibración al Martillar",
+      "default": true
+    }
+  ],
+  "values": {
+    "timeLimit": 95,
+    "maxHealth": 100,
+    "heatRiseRate": 36,
+    "heatCoolRate": 11,
+    "anvilWindowScale": 1.0,
+    "grindSpeed": 38,
+    "overheatDamage": 14,
+    "enableCameraShake": true
+  }
+}

@@ -1,0 +1,17 @@
+FORJA DE FILOS — COMPILAR APK DESDE UN CELULAR
+
+Este ZIP incluye un flujo de GitHub Actions para compilar la APK en la nube.
+
+PASOS GENERALES:
+1. Crear/iniciar sesión en una cuenta de GitHub.
+2. Crear un repositorio nuevo, preferentemente privado.
+3. Subir el contenido de este ZIP (no el ZIP como un único archivo) a la rama main.
+4. Abrir la pestaña Actions del repositorio y ejecutar “Build Android APK” si no se ejecuta automáticamente.
+5. Cuando termine correctamente, abrir la ejecución y descargar el artefacto “forja-de-filos-apk”.
+6. Extraer el artefacto ZIP descargado; dentro estará app-debug.apk.
+7. Abrir la APK en el Samsung A23 y permitir la instalación desde esa fuente si Android lo solicita.
+
+NOTAS:
+- La compilación requiere conexión a Internet; el juego empaquetado está preparado para funcionar offline, sujeto a pruebas reales.
+- Esta APK es de depuración, no una versión firmada para publicar en Play Store.
+- El primer build puede fallar por errores de compilación o dependencias. El ZIP fuente aún necesita una compilación y prueba real.
